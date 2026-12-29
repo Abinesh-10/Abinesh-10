@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a second-year student working across three tracks that I like to combine:
+I'm a third-year student working across three tracks that I like to combine:
 
 - 🛡️ **Cybersecurity**: SOC operations, incident handling, threat intelligence, VAPT
 - 🌐 **Full-stack development**: web and mobile apps, from idea to deployment
@@ -28,9 +28,9 @@ I build projects, enter hackathons, and write up what I learn.
 |---|---|
 | [**Cyber-Sentinel-XDR**](https://github.com/Abinesh-10/Cyber-Sentinel-XDR) | Extended detection and response platform (security capstone) |
 | [**PS-13-MPLS**](https://github.com/Abinesh-10/PS-13-MPLS) | Air-gapped predictive copilot for MPLS network operations (hackathon build) |
-| [**API-Tester-AI-Triage**](https://github.com/Abinesh-10/API-Tester-AI-Triage) | API testing with AI-assisted triage of failures |
-| [**AIDA-Security-Analysis**](https://github.com/Abinesh-10/AIDA-Security-Analysis) | Security analysis work |
-| [**Weather-App**](https://github.com/Abinesh-10/Weather-App) | Weather app |
+| [**API-Tester-AI-Triage**](https://github.com/Abinesh-10/API-Tester-AI-Triage) | API security scanner with OWASP checks and AI-assisted triage |
+| [**AIDA-Security-Analysis**](https://github.com/Abinesh-10/AIDA-Security-Analysis) | Browser-based CSV analysis with data-quality checks and AI-written summaries |
+| [**Weather-App**](https://github.com/Abinesh-10/Weather-App) | Live weather conditions and forecasts from a public API |
 | [**College-Bus-Tracking-v3.6**](https://github.com/Abinesh-10/College-Bus-Tracking-v3.6) | Live college bus tracking app |
 
 ## Tech stack
