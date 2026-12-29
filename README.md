@@ -1,24 +1,51 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg"><img src="assets/portrait-light.svg" width="374" align="middle" alt="Portrait of Abinesh wearing headphones, as a dithered black and white picture"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="440" align="middle" alt="Abinesh M. Lives in: Chennai, India; Degree: B.E. Cybersecurity, SIMATS; Second degree: B.S. Data Science, IIT Madras; Looking for: Security or software internship; Languages: TypeScript, Python, JavaScript, C++; Front end: React, Next.js, three.js; Back end: Node.js, Express, Supabase; Databases: PostgreSQL, SQLite; Email: abiadesh0@gmail.com; LinkedIn: abinesh-m10; Contributions: 998; Busiest day: 67 on 5 October; Longest streak: 8 days"></picture>
-</p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/name-still.webp"><img src="assets/name.webp" width="100%" alt="abinesh, in polished blue and copper metal letters"></picture></p>
 
-### Projects
+I'm a third-year student in Chennai, studying cybersecurity at SIMATS and data science at IIT Madras. I build security tools and full-stack web apps, mostly in TypeScript and Python.
 
-**[Cyber-Sentinel-XDR](https://github.com/Abinesh-10/Cyber-Sentinel-XDR)** runs five simulated attacks against a small network and shows them being detected live.
+I'm looking for an internship in security or software engineering. Reach me on [LinkedIn](https://linkedin.com/in/abinesh-m10) or at [abiadesh0@gmail.com](mailto:abiadesh0@gmail.com).
 
-**[API-Tester-AI-Triage](https://github.com/Abinesh-10/API-Tester-AI-Triage)** checks your own API for OWASP issues, then has an LLM explain what it found.
+<a href="https://github.com/Abinesh-10/API-Tester-AI-Triage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/api-still.webp"><img align="left" src="assets/api.webp" width="170" alt="Metal code braces"></picture></a>
 
-**[PS-13-MPLS](https://github.com/Abinesh-10/PS-13-MPLS)** generates MPLS network telemetry and lets you break links on purpose. Built for an ISRO hackathon.
+### [API-Tester-AI-Triage](https://github.com/Abinesh-10/API-Tester-AI-Triage)
 
-**[Kitez](https://github.com/Abinesh-10/kitez-career-counselling)** is a booking site and student portal for a career counsellor. It's live at [careercounsellingpremalatha.in](https://careercounsellingpremalatha.in).
+Sends real attack requests to an API you own. It replays calls without the login token, tries to read one user's data as another, and cracks weak JWT secrets. Every finding keeps the request and response that proved it, and an LLM explains the fix.
 
-**[LocalLink](https://github.com/Abinesh-10/locallink)** is a neighbourhood marketplace for hiring, renting, buying and selling, with chat.
+<br clear="left">
 
-**[Bloom](https://github.com/Abinesh-10/bloom)** lets you grow 3D flowers by moving your hands in front of a webcam.
+<a href="https://github.com/Abinesh-10/Cyber-Sentinel-XDR"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/xdr-still.webp"><img align="left" src="assets/xdr.webp" width="170" alt="Metal target"></picture></a>
 
-### My year on GitHub
+### [Cyber-Sentinel-XDR](https://github.com/Abinesh-10/Cyber-Sentinel-XDR)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" align="middle" alt="3D chart of 998 contributions over the past year"></picture>
+A simulated network you can attack. Launch a DDoS, port scan, brute force, packet sniffing or malware outbreak, then follow it from detection to alert to report.
 
-[LinkedIn](https://linkedin.com/in/abinesh-m10) · [Email](mailto:abiadesh0@gmail.com)
+<br clear="left">
+
+<a href="https://github.com/Abinesh-10/PS-13-MPLS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mpls-still.webp"><img align="left" src="assets/mpls.webp" width="170" alt="Metal model of the network, one data centre, two hubs and five branches"></picture></a>
+
+### [PS-13-MPLS](https://github.com/Abinesh-10/PS-13-MPLS)
+
+Test data for predicting faults on an air-gapped MPLS network. It has 8 sites, 7 links and four faults you can trigger, each logged from the minute it starts. Built for ISRO's Bharatiya Antariksh Hackathon 2026.
+
+<br clear="left">
+
+<a href="https://github.com/Abinesh-10/kitez-career-counselling"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/kite-still.webp"><img align="left" src="assets/kite.webp" width="170" alt="Metal kite"></picture></a>
+
+### [Kitez Career Counselling](https://github.com/Abinesh-10/kitez-career-counselling)
+
+A career counsellor's website with bookings, paid video programmes and a student portal. Payments run on Razorpay. It's live at <a href="https://careercounsellingpremalatha.in">careercounsellingpremalatha.in</a>.
+
+<br clear="left">
+
+<a href="https://github.com/Abinesh-10/locallink"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pin-still.webp"><img align="left" src="assets/pin.webp" width="170" alt="Metal map pin"></picture></a>
+
+### [LocalLink](https://github.com/Abinesh-10/locallink)
+
+Hire, rent, buy and sell in your own neighbourhood, with chat. Workers earn a trust score from their ratings, finished jobs, response rate and ID checks.
+
+<br clear="left">
+
+<a href="https://github.com/Abinesh-10/bloom"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/bloom-still.webp"><img align="left" src="assets/bloom.webp" width="170" alt="Metal flower"></picture></a>
+
+### [Bloom](https://github.com/Abinesh-10/bloom)
+
+Hold your palm up to the webcam and branches grow from your fingertips. Spread your thumb and finger to open the flowers, pinch to close them.
