@@ -1,66 +1,46 @@
-<h1 align="center">Hi, I'm Abinesh M 👋</h1>
-<p align="center">
-  <b>Cybersecurity · Full-Stack Development · AI/ML Engineering</b><br/>
-  Dual-degree student at SIMATS Engineering College &amp; IIT Madras · Tamil Nadu, India
-</p>
+# Hi, I'm Abinesh
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.E.-CSE%20(Cybersecurity)-0b5fff?style=flat-square" />
-  <img src="https://img.shields.io/badge/B.S.-Data%20Science%20(IIT%20Madras)-0b5fff?style=flat-square" />
-  <img src="https://img.shields.io/badge/Batch-2024--2028-444?style=flat-square" />
-</p>
+I'm a third-year student in Tamil Nadu, India, studying for two degrees: a B.E. in Computer Science (Cybersecurity) at SIMATS Engineering and a B.S. in Data Science at IIT Madras.
 
----
+I build security tools and full-stack web apps, and I'm interested in where AI is useful in security work.
 
-## About me
+## Projects
 
-I'm a third-year student working across three tracks that I like to combine:
+### Security
 
-- 🛡️ **Cybersecurity**: SOC operations, incident handling, threat intelligence, VAPT
-- 🌐 **Full-stack development**: web and mobile apps, from idea to deployment
-- 🤖 **AI/ML engineering**: applying models to security and operations problems
+**[Cyber-Sentinel-XDR](https://github.com/Abinesh-10/Cyber-Sentinel-XDR)**: my security capstone. It simulates five kinds of attack on a small network and takes each one through rule-based detection, alerts, analytics and a report.<br>
+<sub>React · TanStack Start · Node.js · Socket.IO · SQLite</sub>
 
-I build projects, enter hackathons, and write up what I learn.
+<a href="https://github.com/Abinesh-10/Cyber-Sentinel-XDR"><img src="https://raw.githubusercontent.com/Abinesh-10/Cyber-Sentinel-XDR/master/docs/topology.png" alt="Cyber-Sentinel-XDR network topology view" width="640"></a>
 
-## Featured projects
+**[API-Tester-AI-Triage](https://github.com/Abinesh-10/API-Tester-AI-Triage)**: scans an API you own for problems such as broken authentication and IDOR using real HTTP requests. An LLM then explains the findings, but can't add any of its own.<br>
+<sub>TypeScript · Express · PostgreSQL · React · Anthropic API</sub>
 
-| Project | What it is |
-|---|---|
-| [**Cyber-Sentinel-XDR**](https://github.com/Abinesh-10/Cyber-Sentinel-XDR) | Extended detection and response platform (security capstone) |
-| [**PS-13-MPLS**](https://github.com/Abinesh-10/PS-13-MPLS) | Air-gapped predictive copilot for MPLS network operations (hackathon build) |
-| [**API-Tester-AI-Triage**](https://github.com/Abinesh-10/API-Tester-AI-Triage) | API security scanner with OWASP checks and AI-assisted triage |
-| [**AIDA-Data-Analyst**](https://github.com/Abinesh-10/AIDA-Data-Analyst) | Browser-based CSV analysis with data-quality checks and AI-written summaries |
-| [**Weather-App**](https://github.com/Abinesh-10/Weather-App) | Live weather conditions and forecasts from a public API |
-| [**College-Bus-Tracking-v3.6**](https://github.com/Abinesh-10/College-Bus-Tracking-v3.6) | Live college bus tracking app |
+**[PS-13-MPLS](https://github.com/Abinesh-10/PS-13-MPLS)**: a network telemetry simulator with injectable faults, built for the ISRO Bharatiya Antariksh Hackathon 2026. It's the groundwork for predicting faults on air-gapped networks; the prediction stage isn't built yet.<br>
+<sub>Python · SQLite</sub>
 
-## Tech stack
+### Web
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**[Kitez Career Counselling](https://github.com/Abinesh-10/kitez-career-counselling)**: a website and booking platform for a career counsellor, live at [careercounsellingpremalatha.in](https://careercounsellingpremalatha.in). It has a student portal, paid video programmes and an admin panel.<br>
+<sub>Next.js · TypeScript · Supabase · Razorpay</sub>
 
-## GitHub stats
+**[LocalLink](https://github.com/Abinesh-10/locallink)**: a neighbourhood marketplace for hiring, renting, buying and selling, with chat and community posts.<br>
+<sub>React · Express · PostgreSQL · Socket.IO</sub>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Abinesh-10&show_icons=true&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abinesh-10&layout=compact&hide_border=true" />
-</p>
+**[Bloom](https://github.com/Abinesh-10/bloom)**: grow glowing 3D branches and flowers by moving your hand in front of a webcam.<br>
+<sub>React · three.js · MediaPipe</sub>
 
-## Currently
+## Tools I use
 
-- Building security-focused and AI-assisted projects
-- Preparing for internships in cybersecurity and software engineering
-- Learning data science through the IIT Madras BS program
+- **Languages:** TypeScript, JavaScript, Python, C++
+- **Web and mobile:** React, Next.js, Node.js, Express, Flutter
+- **Data and hosting:** PostgreSQL, Supabase, SQLite, Vercel
+- **Everyday:** Linux, Git
 
-## Get in touch
+My coursework repos cover ethical hacking, incident handling, threat intelligence and DevSecOps.
 
-📧 abiadesh0@gmail.com
+## Contact
+
+I'm preparing for internships in cybersecurity and software engineering.
+
+[LinkedIn](https://linkedin.com/in/abinesh-m10) · [abiadesh0@gmail.com](mailto:abiadesh0@gmail.com)
