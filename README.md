@@ -11,8 +11,6 @@ I build security tools and full-stack web apps, and I'm interested in where AI i
 **[Cyber-Sentinel-XDR](https://github.com/Abinesh-10/Cyber-Sentinel-XDR)**: my security capstone. It simulates five kinds of attack on a small network and takes each one through rule-based detection, alerts, analytics and a report.<br>
 <sub>React · TanStack Start · Node.js · Socket.IO · SQLite</sub>
 
-<a href="https://github.com/Abinesh-10/Cyber-Sentinel-XDR"><img src="https://raw.githubusercontent.com/Abinesh-10/Cyber-Sentinel-XDR/master/docs/topology.png" alt="Cyber-Sentinel-XDR network topology view" width="640"></a>
-
 **[API-Tester-AI-Triage](https://github.com/Abinesh-10/API-Tester-AI-Triage)**: scans an API you own for problems such as broken authentication and IDOR using real HTTP requests. An LLM then explains the findings, but can't add any of its own.<br>
 <sub>TypeScript · Express · PostgreSQL · React · Anthropic API</sub>
 
