@@ -29,7 +29,7 @@ I build projects, enter hackathons, and write up what I learn.
 | [**Cyber-Sentinel-XDR**](https://github.com/Abinesh-10/Cyber-Sentinel-XDR) | Extended detection and response platform (security capstone) |
 | [**PS-13-MPLS**](https://github.com/Abinesh-10/PS-13-MPLS) | Air-gapped predictive copilot for MPLS network operations (hackathon build) |
 | [**API-Tester-AI-Triage**](https://github.com/Abinesh-10/API-Tester-AI-Triage) | API security scanner with OWASP checks and AI-assisted triage |
-| [**AIDA-Security-Analysis**](https://github.com/Abinesh-10/AIDA-Security-Analysis) | Browser-based CSV analysis with data-quality checks and AI-written summaries |
+| [**AIDA-Data-Analyst**](https://github.com/Abinesh-10/AIDA-Data-Analyst) | Browser-based CSV analysis with data-quality checks and AI-written summaries |
 | [**Weather-App**](https://github.com/Abinesh-10/Weather-App) | Live weather conditions and forecasts from a public API |
 | [**College-Bus-Tracking-v3.6**](https://github.com/Abinesh-10/College-Bus-Tracking-v3.6) | Live college bus tracking app |
 
